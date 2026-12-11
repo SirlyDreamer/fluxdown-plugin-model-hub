@@ -21,7 +21,7 @@
   },
   "engines": { "node": ">=22" },
   "devDependencies": {
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "quickjs-emscripten": "0.31.0"
   }
 }
